@@ -1,11 +1,11 @@
-Welcome to the library-app wiki!
+# Welcome to the library-app wiki!
 
 
 The Library-app is a menu driven console app.
 
 The core function of the app is to allow the user to keep track of either books or comics. The user can keep track of both if they wish. The user should also be allowed to manipulate books to add/update or delete authors. The app allows the user to add multiple authors to a book. 
 
-The App features three models. Two _**main**_ models
+# The App features three models. Two _**main**_ models
 * Book
 * Comic
 
@@ -30,6 +30,7 @@ The app has features which allow a user to:
  * Search for all authors         
  * List active authors     
 
-## All functionality has associated JUnit testing also.        
+## Testing
+All functionality has associated JUnit testing also.        
 
 All Logging capabilities are implemented using MicroUtils Kotlin-Logging. The app also uses persistence using XML/JSON/YAML
